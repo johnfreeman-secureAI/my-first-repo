@@ -94,7 +94,7 @@ Application Security Analyst | Embedded Systems Researcher
 - B.S. Electrical & Computer Engineering (Shiraz University of Technology)  
 - Research interests: Human-centered robotics, embedded AI, privacy-preserving systems  
 - Professional focus: Application security, embedded systems, cryptographic implementation  
-- LinkedIn: [linkedin.com/in/johnfreeman264/)( https://www.linkedin.com/in/freeman264/)  
+- LinkedIn: [linkedin.com/in/johnfreeman264/]( https://www.linkedin.com/in/freeman264/)  
 - GitHub: [github.com/johnfreeman-secureAI]( https://github.com/johnfreeman-secureAI)  
 
 License
